@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 ###############################################################################
 # gpiozero_test.py                                                            #
-# (c) https://github.com/thomaspfeiffer-git/raspberry, 2027                   #
+# (c) https://github.com/thomaspfeiffer-git/raspberry, 2026                   #
 ###############################################################################
 
 """
