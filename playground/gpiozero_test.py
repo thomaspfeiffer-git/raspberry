@@ -6,6 +6,7 @@
 ###############################################################################
 
 """
+Test of library python3-gpiozero.
 """
 
 
@@ -19,7 +20,6 @@ import time
 sys.path.append("../libs/")
 from Logging import Log
 from Shutdown import Shutdown
-
 
 
 ###############################################################################
